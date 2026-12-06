@@ -1,0 +1,10 @@
+# MealKit source module (docs/MODULES.md in the engine). Read by the engine build and tools\module.ps1.
+@format module 1
+name minimap
+version 0.1.0
+engine 0.9
+title Minimap
+summary View-only minimap: world positions to marker places on a round or square map, rotating or north-up, edge markers, level picture
+tags ui map view
+icon map
+requires

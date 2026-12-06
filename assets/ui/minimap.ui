@@ -1,0 +1,37 @@
+# MealKit UI (hand-written): minimap (minimap module). Use it with
+#   use <name> modules/minimap/ui/minimap.ui
+# View model: a list `marks` of minimap::Mark (view/Minimap.h). The map is round; for a square one set `radius 4` on `map` and
+# `circle` off in minimap::Setup. For a level picture, northern letter and other marker shapes, edit your copy of this file
+# (docs/index.md shows how).
+@format ui 1
+board minimap 200 200
+  frame map
+    size 200 200
+    fill #00000099
+    stroke 2 #FFFFFF55
+    radius 100
+    clip
+    frame marks
+      size 200 200
+      constraints center center
+      list marks
+      frame mark
+        size 10 10
+        constraints center center
+        radius 5
+        fill #FFFFFF
+        colorField color
+        visible shown
+        offsetField offsetX offsetY
+        opacityField opacity
+      end
+    end
+    frame you
+      size 8 8
+      constraints center center
+      radius 4
+      fill #FFFFFF
+      stroke 2 #000000AA
+    end
+  end
+end
