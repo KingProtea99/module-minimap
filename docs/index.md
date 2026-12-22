@@ -2,9 +2,15 @@
 
 A view-only minimap: turns world positions into places on a small round or square map widget, with a map that stays north-up or turns with the player, markers that stick to the edge when they are out of range, and an optional picture of the level behind them. Nothing here is simulation state.
 
-- Version 0.1.0, engine 0.9, no required modules
+- Version 0.2.0, engine 0.9, no required modules
 - View: `view/Minimap.h` (`Setup`, `Mark`, `Backdrop`, `place`, `project`, `northOffset`, `backdrop`)
 - UI: `modules/minimap/ui/minimap.ui`
+
+## In the editor
+
+[Modules] > minimap > **Demo**, once the project's game code is built. The world on the left, the minimap made from it on the right: range, turning with the player, the round or square edge. The window ends with the code a game needs for it.
+
+![The minimap demo](images/demo.png)
 
 ## Designer surface
 
@@ -98,4 +104,5 @@ It is arithmetic on positions: subtract the focus, turn by the heading when rota
 
 ## Version history
 
+- 0.2.0: demo in the editor (`editor/`)
 - 0.1.0: first version (`Setup`, `Mark`, `place`, `project`, `northOffset`, `backdrop`, `minimap.ui`)
