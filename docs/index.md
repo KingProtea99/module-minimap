@@ -1,8 +1,8 @@
 # Minimap
 
-A view-only minimap: turns world positions into places on a small round or square map widget, with a map that stays north-up or turns with the player, markers that stick to the edge when they are out of range, and an optional picture of the level behind them. Nothing here is simulation state.
+A round or square minimap for the HUD. It stays north-up or turns with the player, markers out of range stick to the edge, and a picture of the level can lie behind them.
 
-- Version 0.2.0, engine 0.9, no required modules
+- Version 0.2.1, engine 0.9, no required modules
 - View: `view/Minimap.h` (`Setup`, `Mark`, `Backdrop`, `place`, `project`, `northOffset`, `backdrop`)
 - UI: `modules/minimap/ui/minimap.ui`
 
@@ -100,9 +100,10 @@ UI nodes cannot rotate by a bound value, so a rotating map shows markers only. F
 
 ## How it works
 
-It is arithmetic on positions: subtract the focus, turn by the heading when rotating, scale by `mapSize / (2 * range)`, then keep the marker inside the map (shrinking toward the center keeps its direction). It uses `sin`, `cos` and `sqrt`, so it must stay in `view/`: SimCheck rejects them in `sim/`, and results never feed back into the simulation. `Setup` and `Mark` use view fields, so they are outside the content hash.
+Nothing here is simulation state. It is arithmetic on positions: subtract the focus, turn by the heading when rotating, scale by `mapSize / (2 * range)`, then keep the marker inside the map (shrinking toward the center keeps its direction). It uses `sin`, `cos` and `sqrt`, so it must stay in `view/`: SimCheck rejects them in `sim/`, and results never feed back into the simulation. `Setup` and `Mark` use view fields, so they are outside the content hash.
 
 ## Version history
 
+- 0.2.1: short summary, features, Korean text, cover and demo clip for the registry site
 - 0.2.0: demo in the editor (`editor/`)
 - 0.1.0: first version (`Setup`, `Mark`, `place`, `project`, `northOffset`, `backdrop`, `minimap.ui`)

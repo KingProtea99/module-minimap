@@ -1,12 +1,14 @@
 # MealKit source module (docs/MODULES.md in the engine). Read by the engine build and tools\module.ps1.
 @format module 1
 name minimap
-version 0.2.0
+version 0.2.1
 engine 0.9
 title Minimap
 summary Round or square minimap with markers
 category interface
 features Rotating or north-up | Markers stick to the edge | Picture of the level behind it
+summary.ko 표시가 있는 원형 또는 사각형 미니맵
+features.ko 회전 또는 북쪽 고정 | 범위 밖 표시는 가장자리에 | 배경에 레벨 그림
 tags ui map view
 icon map
 requires
