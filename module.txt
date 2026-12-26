@@ -4,7 +4,9 @@ name minimap
 version 0.2.0
 engine 0.9
 title Minimap
-summary View-only minimap: world positions to marker places on a round or square map, rotating or north-up, edge markers, level picture
+summary Round or square minimap with markers
+category interface
+features Rotating or north-up | Markers stick to the edge | Picture of the level behind it
 tags ui map view
 icon map
 requires
